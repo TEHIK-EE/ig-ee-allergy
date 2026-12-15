@@ -8,7 +8,7 @@ Description: "An example of a environmental allergy."
 * code.coding[=].code = #111088007
 * code.coding[=].display = "Latex"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$ee-pract-role)
+* participant.actor = Reference(PractitionerRole/$spd-pract-role)
 * category = #environment
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type

@@ -8,7 +8,7 @@ Description: "An example of a food allergy."
 * code.coding[=].code = #735215001
 * code.coding[=].display = "Apple"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$ee-pract-role)
+* participant.actor = Reference(PractitionerRole/$spd-pract-role)
 * category = #food
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type

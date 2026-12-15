@@ -8,7 +8,7 @@ Description: "An example of a biologic allergy."
 * code.coding[=].code = #288328004
 * code.coding[=].display = "Bee venom"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$ee-pract-role)
+* participant.actor = Reference(PractitionerRole/$spd-pract-role)
 * category = #biologic
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type

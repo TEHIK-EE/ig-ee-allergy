@@ -9,6 +9,9 @@ Alias: $rhk-10 = https://fhir.ee/CodeSystem/rhk10
 Alias: $sct = http://snomed.info/sct
 Alias: $ee-mpi-patient = https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified
 Alias: $ee-pract-role = https://fhir.ee/base/StructureDefinition/ee-practitioner-role
+Alias: $spd-pract-role = https://fhir.ee/spd/StructureDefinition/ee-spd-practitioner-role
+Alias: $spd-practitioner = https://fhir.ee/spd/StructureDefinition/ee-spd-practitioner
+Alias: $spd-org = https://fhir.ee/spd/StructureDefinition/ee-spd-organization
 Alias: $allergy-condition = https://fhir.ee/StructureDefinition/ee-tis-allergy-condition
 
 Alias: $verification-status-VS = https://fhir.ee/ValueSet/allergia-kinnitusstaatus //http://hl7.org/fhir/ValueSet/allergyintolerance-verification
