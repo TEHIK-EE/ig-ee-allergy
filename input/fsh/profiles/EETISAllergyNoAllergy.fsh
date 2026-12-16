@@ -5,11 +5,15 @@ Title: "EE TIS AllergyIntoleranceNoAllergy"
 Description: "A profile when there is NO KNOWN allergy/intolerance."
 * contained 0..0
 * extension 0..0
+* identifier 0..0
+* modifierExtension 0..0
+* note.author[x] 0..0
+* note.time 0..0
 * patient only Reference($ee-mpi-patient) //  // andis errori 
 * encounter 0..0
 //* encounter ^short = "Reference to a contact during which the allergy was discovered. (ee Viide kontaktile, mille käigus allergia tuvastati.)"
 * participant 0..1 
-* participant.actor only Reference(Patient or RelatedPerson or $spd-pract-role)
+* participant.actor only Reference($ee-mpi-patient or RelatedPerson or $spd-pract-role)
 * participant.actor ^short = "When SPD is published, reference must be to SPDPractitionerRole! (ee Kui SPD teenus valmib, peab viide olema sellele.)"
 * participant.function = #author
 * participant.extension 0..0
@@ -57,3 +61,5 @@ Description: "A profile when there is NO KNOWN allergy/intolerance."
 //* reaction.exposureRoute ^short = "Kuidas toimus kokkupuude ainega."
 //* reaction.description ^short = "Täiendav tekstiline kirjeldus allergiast, talumatusest või meditsiinilisest hoiatusest (nt aspiriini talumatus seedetrakti verejooksu tõttu)."
 * lastOccurrence 0..0
+
+* obeys algy-1

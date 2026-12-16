@@ -5,6 +5,10 @@ Title: "EE TIS AllergyIntolerance Patient Reported"
 Description: "A profile for allergy or intolerance which is reported by patient or RelatedPerson."
 * contained 0..0
 * extension 0..0
+* identifier 0..0
+* modifierExtension 0..0
+* note.author[x] 0..0
+* note.time 0..0
 * patient only Reference($ee-mpi-patient) //  // andis errori 
 * encounter 0..0 //^short = "Reference to a contact during which the allergy was discovered. (ee Viide kontaktile, mille käigus allergia tuvastati.)"
 * participant 1..1 
@@ -58,9 +62,14 @@ Description: "A profile for allergy or intolerance which is reported by patient 
 * reaction.note 0..0
 * reaction.manifestation ^short = "How allergy is manifested.(ee Allergilise reaktsiooni kliinilise avaldumise kirjeldus (nt anafülaksia, angioödeem, nõgestõbi). Allergia avaldumine VÕI Reaktsioon allergeenile.)"
 * reaction.manifestation from $manifest-VS
+* reaction.manifestation.concept 1..1
+* reaction.manifestation.concept.coding 1..*
+* reaction.manifestation.reference 0..0
 * reaction.severity 0..0 //^short = "Täheldatud reaktsiooni kliiniline tõsidus (nt kerge, mõõdukas, raske). LOEND!"
 * reaction.onset ^short = "Date of reaction. (ee Kuupäev, millal reaktsioon esmakordselt täheldati.)"
 * reaction.exposureRoute ^short = "What was the route of exposure to the allergen. (ee Kuidas toimus kokkupuude ainega.)"
 * reaction.exposureRoute from $exposure-route-VS
 * reaction.description ^short = "Additional explanation of the allergy. (ee Täiendav tekstiline kirjeldus allergiast, talumatusest või meditsiinilisest hoiatusest (nt aspiriini talumatus seedetrakti verejooksu tõttu)."
 * lastOccurrence 0..0
+
+* obeys algy-1

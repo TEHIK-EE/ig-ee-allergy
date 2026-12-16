@@ -5,10 +5,14 @@ Title: "EE TIS AllergyIntolerance"
 Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaja poolt registreeritav allergia.)"
 * contained 0..0
 * extension 0..0
+* identifier 0..0
+* modifierExtension 0..0
+* note.author[x] 0..0
+* note.time 0..0
 * patient only Reference($ee-mpi-patient) //  // andis errori 
 * encounter ^short = "Reference to a contact during which the allergy was discovered. (ee Viide kontaktile, mille käigus allergia tuvastati.)"
 * participant 1..1 
-* participant.actor only Reference($spd-pract-role)
+* participant.actor only Reference($spd-pract-role or $ee-mpi-patient)
 * participant.actor ^short = "When SPD is published, reference must be to SPDPractitionerRole! (ee Kui SPD teenus valmib, peab viide olema sellele.)"
 * participant.function = #author
 * participant.extension 0..0
@@ -60,6 +64,9 @@ Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaj
 * reaction.substance from $toimeained-VS
 * reaction.manifestation ^short = "How allergy is manifested. (ee Allergilise reaktsiooni kliinilise avaldumise kirjeldus (nt anafülaksia, angioödeem, nõgestõbi). Allergia avaldumine VÕI Reaktsioon allergeenile.)"
 * reaction.manifestation from $manifest-VS
+* reaction.manifestation.concept 1..1
+* reaction.manifestation.concept.coding 1..*
+* reaction.manifestation.reference 0..0
 * reaction.severity ^short = "Severity of the reaction. (ee Täheldatud reaktsiooni kliiniline tõsidus (näiteks kerge, mõõdukas, raske)."
 * reaction.severity from $severity-VS
 * reaction.onset ^short = "Date of reaction. (ee Kuupäev, millal reaktsioon esmakordselt täheldati.)"
@@ -67,6 +74,8 @@ Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaj
 * reaction.exposureRoute from $exposure-route-VS
 * reaction.description ^short = "Additional explanation of the allergy. (ee Täiendav tekstiline kirjeldus allergiast, talumatusest või meditsiinilisest hoiatusest (nt aspiriini talumatus seedetrakti verejooksu tõttu)."
 * lastOccurrence 0..0
+
+* obeys algy-1
 
 * obeys ai-active-not-refuted
 * obeys ai-active-not-entered-in-error
