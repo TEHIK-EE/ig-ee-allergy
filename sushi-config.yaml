@@ -12,7 +12,7 @@ title: "EE TIS Allergy IG" # REPLACE_ME:
 description: TEHIK IG starter project to Allergy # REPLACE_ME:
 status: draft # active | draft | active | retired | unknown # REPLACE_ME: according to maturity of the IG
 license: MIT
-version: 0.1.0 #REPLACE_ME: start with 0.1.0 and increment as needed
+version: 0.2.0 #REPLACE_ME: start with 0.1.0 and increment as needed
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
 # it can be a single item OR and array here (but so far SUSHI only
