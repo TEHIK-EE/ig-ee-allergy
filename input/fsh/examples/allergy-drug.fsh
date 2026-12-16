@@ -9,11 +9,12 @@ Description: "An example of a medication allergy."
 * code.coding[=].display = "Beetalaktaamantibiootikumid, penitsilliinid"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
+* participant.function = #author
 * category = #medication
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
 * type.coding.display = "Allergia"
-* recordedDate = "2012-12-13" 
+* recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
 * note.text = "Hirmsasti sügeleb."
@@ -26,6 +27,6 @@ Description: "An example of a medication allergy."
 * reaction.manifestation.concept.coding.code = #40275004
 * reaction.manifestation.concept.coding.display = "Kontaktdermatiit"
 * reaction.severity = $severity#mild "Mild"
-* reaction.exposureRoute = $sct#447694001 "Respiratory tract route"
+* reaction.exposureRoute = $sct#26643006 "Suukaudne manustamisviis"
 * reaction.onset = "2024-11-11"
-* reaction.description = "koleluguonhirmus"
+* reaction.description = "Penitsilliinikuuri teisel päeval tekkis nahalööve."

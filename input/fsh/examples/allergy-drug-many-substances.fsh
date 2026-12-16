@@ -6,14 +6,15 @@ Description: "Example of a medication allergy where several different penicillin
 * language = #et
 * code.coding[0].system = $allergy-code
 * code.coding[=].code = #764146007 
-* code.coding[=].display = "Substance with penicillin structure"
+* code.coding[=].display = "Penitsilliin"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
+* participant.function = #author
 * category = #medication
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
 * type.coding.display = "Allergia"
-* recordedDate = "2012-12-13" 
+* recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
 * note.text = "Hirmsasti sügeleb."
@@ -28,7 +29,7 @@ Description: "Example of a medication allergy where several different penicillin
 * reaction[0].manifestation.concept.coding.code = #2129002
 * reaction[0].manifestation.concept.coding.display = "Neeluturse"
 * reaction[0].severity = $severity#mild "Mild"
-* reaction[0].exposureRoute = $sct#447694001 "Respiratory tract route"
+* reaction[0].exposureRoute = $sct#26643006 "Suukaudne manustamisviis"
 * reaction[0].onset = "2024-11-11"
 * reaction[0].description = "Osadele penitsilliinitüvedele allergiline"
 * reaction[1].extension[+].url = "https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-reaction-grouper"

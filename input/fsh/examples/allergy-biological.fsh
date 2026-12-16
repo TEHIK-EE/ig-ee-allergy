@@ -6,14 +6,15 @@ Description: "An example of a biologic allergy."
 * language = #et
 * code.coding[0].system = $sct
 * code.coding[=].code = #288328004
-* code.coding[=].display = "Bee venom"
+* code.coding[=].display = "Mesilase mürk"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
+* participant.function = #author
 * category = #biologic
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
 * type.coding.display = "Allergia"
-* recordedDate = "2012-12-13" 
+* recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
 * note.text = "Hirmsasti sügeleb."
@@ -22,9 +23,9 @@ Description: "An example of a biologic allergy."
 * reaction.extension[0].url = "https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-diagnosis"
 * reaction.extension[=].valueReference = Reference(AllergyCondition1) //"https://fhir.ee/StructureDefinition/ee-tis-allergy-condition" //Reference(Condition/$allergy-condition) //"https://fhir.ee/StructureDefinition/ee-tis-allergy-condition"
 * reaction.manifestation.concept.coding.system = $sct
-* reaction.manifestation.concept.coding.code = #247472004
-* reaction.manifestation.concept.coding.display = "Paistetus"
+* reaction.manifestation.concept.coding.code = #126485001
+* reaction.manifestation.concept.coding.display = "Nõgeslööve"
 * reaction.severity = $severity#mild "Mild"
-* reaction.exposureRoute = $sct#6064005 "Topical route"
+* reaction.exposureRoute = $sct#448598008 "Kutaanne manustamisviis"
 * reaction.onset = "2024-11-11"
-* reaction.description = "koleluguonhirmus"
+* reaction.description = "Mesilase nõelamiskohta tekkisid sügelevad kublad."

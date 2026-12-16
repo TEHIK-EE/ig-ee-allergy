@@ -6,14 +6,15 @@ Description: "An example of a environmental allergy."
 * language = #et
 * code.coding[0].system = $sct
 * code.coding[=].code = #111088007
-* code.coding[=].display = "Latex"
+* code.coding[=].display = "Lateks"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
+* participant.function = #author
 * category = #environment
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
 * type.coding.display = "Allergia"
-* recordedDate = "2012-12-13" 
+* recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
 * note.text = "Käinud juba 5 erineva allergoloogi juures."
@@ -25,6 +26,6 @@ Description: "An example of a environmental allergy."
 * reaction.manifestation.concept.coding.code = #40275004
 * reaction.manifestation.concept.coding.display = "Kontaktdermatiit"
 * reaction.severity = $severity#mild "Mild"
-* reaction.exposureRoute = $sct#447694001 "Respiratory tract route"
+* reaction.exposureRoute = $sct#447694001 "Kutaanne manustamisviis"
 * reaction.onset = "2024-11-11"
-* reaction.description = "koleluguonhirmus"
+* reaction.description = "Lateksikinnaste kandmise järel tekkis kätele kontaktdermatiit."

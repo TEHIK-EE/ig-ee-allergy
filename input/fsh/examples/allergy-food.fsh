@@ -6,14 +6,15 @@ Description: "An example of a food allergy."
 * language = #et
 * code.coding[0].system = $sct
 * code.coding[=].code = #735215001
-* code.coding[=].display = "Apple"
+* code.coding[=].display = "Õun"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
+* participant.function = #author
 * category = #food
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
 * type.coding.display = "Allergia"
-* recordedDate = "2012-12-13" 
+* recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
 * note.text = "Käinud juba 5 erineva allergoloogi juures."
@@ -25,6 +26,6 @@ Description: "An example of a food allergy."
 * reaction.manifestation.concept.coding.code = #81950002
 * reaction.manifestation.concept.coding.display = "Keele turse"
 * reaction.severity = $severity#mild "Mild"
-* reaction.exposureRoute = $sct#448598008 "Cutaneous route"
+* reaction.exposureRoute = $sct#26643006 "Suukaudne manustamisviis"
 * reaction.onset = "2024-11-11"
-* reaction.description = "koleluguonhirmus"
+* reaction.description = "Umbes 15 minutit pärast õuna söömist tekkis keele turse."

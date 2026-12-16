@@ -8,6 +8,6 @@ Description: "Example of a diagnose related to allergy"
 * clinicalStatus = #active
 * clinicalStatus.coding.system = "http://terminology.hl7.org/CodeSystem/condition-clinical"
 * code.coding.system = $rhk-10
-* code.coding.code = #J30.1
-* code.coding.display = "Õietolmu põhjustatud allergiline riniit" 
+* code.coding.code = #T78.4
+* code.coding.display = "Täpsustamata allergia" 
 * subject = Reference(Patient/patientExampleMPI)
