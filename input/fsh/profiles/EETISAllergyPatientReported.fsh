@@ -53,7 +53,7 @@ Description: "A profile for allergy or intolerance which is reported by patient 
 * type 0..0
 //* type ^short = "Allergy, intolerance or non-allerganic reaction. (ee Kirjeldab, kas seisund on allergia, mitteallergiline talumatus või teadmata tüüpi (nt kui pole teada, kas tegemist on allergiaga või talumatusega).)"
 * reaction 1..*
-//* reaction.extension 0..*
+* reaction.extension 0..0
 //* reaction.extension contains
 //    ExtensionEETISAllergyDiagnosis named diagnose 0..1
 * reaction.substance 0..0 // ^short = "Toimeaine, mis põhjustas reaktsiooni.Kasutatakse kategooria |Ravim| korral."

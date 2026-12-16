@@ -12,7 +12,7 @@ Description: "A profile when there is NO KNOWN allergy/intolerance."
 * patient only Reference($ee-mpi-patient) //  // andis errori 
 * encounter 0..0
 //* encounter ^short = "Reference to a contact during which the allergy was discovered. (ee Viide kontaktile, mille käigus allergia tuvastati.)"
-* participant 0..1 
+* participant 1..1 
 * participant.actor only Reference($ee-mpi-patient or RelatedPerson or $spd-pract-role)
 * participant.actor ^short = "When SPD is published, reference must be to SPDPractitionerRole! (ee Kui SPD teenus valmib, peab viide olema sellele.)"
 * participant.function = #author
@@ -23,8 +23,11 @@ Description: "A profile when there is NO KNOWN allergy/intolerance."
 * note 0..1
 * code ^short = "Only 'No known allergy' is allowed. (ee Lubatud on ainult üks kood, mis väljendab allergia puudumist.)"
 * code 1..1
-* code = #716186003
-* code from $allergy-code-VS  
+* code.coding.display = #716186003
+* code.coding.system = $sct
+* code.coding 1..1
+* code.text 0..0
+//* code from $allergy-code-VS  
 * code.id 0..0
 * code.extension 0..0
 //* code.text ^short = "Aine kirjeldus, mis võib vallandada reaktsiooni. Kohustuslik ja võib korduda, kui kood pole piisav või on mitu kirjeldust."
@@ -47,6 +50,7 @@ Description: "A profile when there is NO KNOWN allergy/intolerance."
 * verificationStatus ^short = "Use only |presumed| or |entered-in-error|"
 * verificationStatus 1..1
 * verificationStatus from $verification-status-VS 
+* criticality 0..0
 //* criticality ^short = "Potentsiaalne risk tulevaste eluohutavate kõrvaltoimete tekkeks, kui inimene puutub kokku ainega, mis on teadaolevalt põhjustanud kõrvaltoimeid."
 //* criticality ^binding.description = "siia tuleb loend"
 //* type ^short = "Allergy, intolerance or non-allerganic reaction. (ee Kirjeldab, kas seisund on allergia, mitteallergiline talumatus või teadmata tüüpi (nt kui pole teada, kas tegemist on allergiaga või talumatusega).)"
@@ -63,3 +67,8 @@ Description: "A profile when there is NO KNOWN allergy/intolerance."
 * lastOccurrence 0..0
 
 * obeys algy-1
+
+* obeys ai-active-not-refuted
+* obeys ai-active-not-entered-in-error
+* obeys ai-resolved-not-refuted
+* obeys ai-resolved-not-entered-in-error

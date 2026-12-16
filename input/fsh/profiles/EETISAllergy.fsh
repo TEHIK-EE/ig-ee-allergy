@@ -2,7 +2,7 @@ Profile: EETISAllergyIntolerance
 Parent: AllergyIntolerance
 Id: ee-tis-allergy-intolerance
 Title: "EE TIS AllergyIntolerance"
-Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaja poolt registreeritav allergia.)"
+Description: "A base profile for allergy and intolerance for everything except medication allergy which have their own profile. (ee Tervishoiutöötaja poolt registreeritav MITTE-ravimi allergia (toit, keskkond, bioloogiline ainallergia.)"
 * contained 0..0
 * extension 0..0
 * identifier 0..0
@@ -57,11 +57,11 @@ Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaj
 * reaction.note 0..0
 * reaction.extension 0..*
 * reaction.extension contains
-    ExtensionEETISAllergyDiagnosis named diagnose 0..1
+    ExtensionEETISAllergyDiagnosis named diagnose 0..*
 * reaction.extension ^short = "This is a reference to a Condition-extension which will be replaced in the future when Condition IG is ready and available."
-* reaction.substance ^short = "Main ingredient which caused allergy. (ee Toimeaine, mis põhjustas reaktsiooni.Kasutatakse kategooria |Ravim| korral.)"
-* reaction.substance ^short = "Use https://fhir.ee/ValueSet/toimeained Nb! VS is from MedIn. NB!(ee Toimeainete loend Ravimiregistrist. NB! Ei ole Terminoloogiaserveris!)"
-* reaction.substance from $toimeained-VS
+//* reaction.substance ^short = "Main ingredient which caused allergy. (ee Toimeaine, mis põhjustas reaktsiooni.Kasutatakse kategooria |Ravim| korral.)"
+//* reaction.substance ^short = "Use https://fhir.ee/ValueSet/toimeained Nb! VS is from MedIn. NB!(ee Toimeainete loend Ravimiregistrist. NB! Ei ole Terminoloogiaserveris!)"
+* reaction.substance 0..0 // from $toimeained-VS
 * reaction.manifestation ^short = "How allergy is manifested. (ee Allergilise reaktsiooni kliinilise avaldumise kirjeldus (nt anafülaksia, angioödeem, nõgestõbi). Allergia avaldumine VÕI Reaktsioon allergeenile.)"
 * reaction.manifestation from $manifest-VS
 * reaction.manifestation.concept 1..1
@@ -77,31 +77,9 @@ Description: "A base profile for allergy and intolerance. (ee Tervishoiutöötaj
 
 * obeys algy-1
 
+* obeys algy-2
+
 * obeys ai-active-not-refuted
 * obeys ai-active-not-entered-in-error
 * obeys ai-resolved-not-refuted
 * obeys ai-resolved-not-entered-in-error
-
-Invariant: ai-active-not-refuted
-Description: "If clinicalStatus is active, verificationStatus must not be refuted."
-Severity: #error
-Expression: "clinicalStatus.coding.where(code='active').exists() implies verificationStatus.coding.where(code='refuted').empty()"
-
-
-Invariant: ai-active-not-entered-in-error
-Description: "If clinicalStatus is active, verificationStatus must not be entered-in-error."
-Severity: #error
-Expression: "clinicalStatus.coding.where(code='active').exists() implies verificationStatus.coding.where(code='entered-in-error').empty()"
-
-
-Invariant: ai-resolved-not-refuted
-Description: "If clinicalStatus is resolved, verificationStatus must not be refuted."
-Severity: #error
-Expression: "clinicalStatus.coding.where(code='resolved').exists() implies verificationStatus.coding.where(code='refuted').empty()"
-
-
-Invariant: ai-resolved-not-entered-in-error
-Description: "If clinicalStatus is resolved, verificationStatus must not be entered-in-error."
-Severity: #error
-Expression: "clinicalStatus.coding.where(code='resolved').exists() implies verificationStatus.coding.where(code='entered-in-error').empty()"
-

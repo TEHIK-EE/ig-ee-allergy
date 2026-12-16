@@ -60,7 +60,7 @@ Description: "A profile for allergy and intolerance to medication. (ee Tervishoi
 * reaction.extension 0..*
 * reaction.extension contains
     ExtensionEETISAllergyReactionGrouper named grouper 0..1 and
-    ExtensionEETISAllergyDiagnosis named diagnose 0..1
+    ExtensionEETISAllergyDiagnosis named diagnose 0..*
 * reaction.extension ^short = "diagnose is a reference to a Condition-extension which will be replaced in the future when Condition IG is ready and available. grouper is for grouping different substances with same reaction together."
 * reaction.substance ^short = "Main ingredient which caused allergy. (ee Toimeaine, mis põhjustas reaktsiooni.Kasutatakse kategooria |Ravim| korral.)"
 * reaction.substance ^short = "Use https://fhir.ee/ValueSet/toimeained Nb! VS is from MedIn. NB!(ee Toimeainete loend Ravimiregistrist. NB! Ei ole Terminoloogiaserveris!)"
@@ -79,6 +79,11 @@ Description: "A profile for allergy and intolerance to medication. (ee Tervishoi
 * lastOccurrence 0..0
 
 * obeys algy-1
+
+* obeys ai-active-not-refuted
+* obeys ai-active-not-entered-in-error
+* obeys ai-resolved-not-refuted
+* obeys ai-resolved-not-entered-in-error
 
 /*
 * obeys ai-active-not-refuted
