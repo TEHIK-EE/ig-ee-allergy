@@ -8,7 +8,7 @@ Description: "An example of a medication allergy."
 * code.coding[=].code = #J01C
 * code.coding[=].display = "Beetalaktaamantibiootikumid, penitsilliinid"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$spd-pract-role)
+* participant.actor = Reference(PractitionerRole1)
 * category = #medication
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type

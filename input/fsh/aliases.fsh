@@ -43,3 +43,8 @@ Alias: $manifest-VS = https://fhir.ee/ValueSet/allergia-reaktsiooni-avaldumine
 
 Alias: $sugu = https://fhir.ee/CodeSystem/administratiivne-sugu
 
+Alias: $erialad = https://fhir.ee/CodeSystem/erialad
+Alias: $erialad-VS = https://fhir.ee/ValueSet/erialad
+
+Alias: $occupation-VS = https://fhir.ee/ValueSet/ametite-klassifikaator
+Alias: $occupation = https://fhir.ee/CodeSystem/ametite-klassifikaator

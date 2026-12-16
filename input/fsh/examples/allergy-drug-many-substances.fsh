@@ -8,7 +8,7 @@ Description: "Example of a medication allergy where several different penicillin
 * code.coding[=].code = #764146007 
 * code.coding[=].display = "Substance with penicillin structure"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$spd-pract-role)
+* participant.actor = Reference(PractitionerRole1)
 * category = #medication
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type

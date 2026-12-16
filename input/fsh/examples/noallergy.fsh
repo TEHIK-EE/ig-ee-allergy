@@ -11,7 +11,7 @@ Description: "An example of a no known allergy."
 * code.coding.code = #716186003 //"No Known Allergy"
 * code.coding.display = "No Known Allergy"
 * patient = Reference(Patient/patientExampleMPI)
-* participant.actor = Reference(PractitionerRole/$spd-pract-role)
+* participant.actor = Reference(PractitionerRole1)
 //* category = #food
 * recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
