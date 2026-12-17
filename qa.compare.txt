@@ -1,0 +1,328 @@
+EE TIS IG Allergy : Validation Results
+=========================================
+
+err = 5, warn = 211, info = 24, broken links = 0
+$--
+Generated $--. FHIR version $-- for ig-ee-allergy#$-- (canonical = https://fhir.ee/allergy)
+ Build Errors : 0 / 3 / 0
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyBiologic : 0 / 8 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyEnvironment : 1 / 8 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyFood : 1 / 8 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyMedication : 1 / 14 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyMedicationFourSubstances : 1 / 20 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedDrug : 0 / 4 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedFood : 0 / 4 / 1
+ /github/workspace/fsh-generated/resources/AllergyIntolerance-noAllergy : 1 / 4 / 1
+ /github/workspace/fsh-generated/resources/Condition-AllergyCondition1 : 0 / 0 / 1
+ /github/workspace/fsh-generated/resources/ImplementationGuide-ig-ee-allergy : 0 / 3 / 17
+ /github/workspace/fsh-generated/resources/Patient-patientExampleMPI : 0 / 3 / 1
+ /github/workspace/fsh-generated/resources/PractitionerRole-PractitionerRole1 : 0 / 3 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-condition : 0 / 5 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-diagnosis : 0 / 2 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance : 0 / 38 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-medication : 0 / 46 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-no-allergy : 0 / 19 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-patient-reported : 0 / 17 / 2
+ /github/workspace/fsh-generated/resources/StructureDefinition-ee-tis-allergy-reaction-grouper : 0 / 2 / 2
+</table>
+
+== n/a ==
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyBiologic.json ==
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.type: ValueSet 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp' not found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.criticality: ValueSet 'https://fhir.ee/ValueSet/allergia-kriitilisus' not found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: AllergyIntolerance/AllergyBiologic: AllergyIntolerance.reaction[0].severity: ValueSet 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste' not found
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyEnvironment.json ==
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.type: ValueSet 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp' not found
+ERROR: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.type.coding[0].display: Wrong Display Name 'Allergia' for http://hl7.org/fhir/allergy-intolerance-type#allergy. Valid display is 'Allergy' (for the language(s) 'et')
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.criticality: ValueSet 'https://fhir.ee/ValueSet/allergia-kriitilisus' not found
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: AllergyIntolerance/AllergyEnvironment: AllergyIntolerance.reaction[0].severity: ValueSet 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste' not found
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyFood.json ==
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.type: ValueSet 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp' not found
+ERROR: AllergyIntolerance/AllergyFood: AllergyIntolerance.type.coding[0].display: Wrong Display Name 'Allergia' for http://hl7.org/fhir/allergy-intolerance-type#allergy. Valid display is 'Allergy' (for the language(s) 'et')
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.criticality: ValueSet 'https://fhir.ee/ValueSet/allergia-kriitilisus' not found
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: AllergyIntolerance/AllergyFood: AllergyIntolerance.reaction[0].severity: ValueSet 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste' not found
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyMedication.json ==
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.type: ValueSet 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp' not found
+ERROR: AllergyIntolerance/AllergyMedication: AllergyIntolerance.type.coding[0].display: Wrong Display Name 'Allergia' for http://hl7.org/fhir/allergy-intolerance-type#allergy. Valid display is 'Allergy' (for the language(s) 'et')
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.criticality: ValueSet 'https://fhir.ee/ValueSet/allergia-kriitilisus' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.code: ValueSet 'https://fhir.ee/ValueSet/atc-ee' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.code: Unable to check whether the code is in the value set '' because the code system https://fhir.ee/CodeSystem/atc-ee was not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.code.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/atc-ee' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.reaction[0].substance: ValueSet 'https://fhir.ee/ValueSet/toimeained' not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.reaction[0].substance: Unable to check whether the code is in the value set '' because the code system https://fhir.ee/CodeSystem/toimeained was not found
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.reaction[0].substance.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/toimeained' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedication: AllergyIntolerance.reaction[0].severity: ValueSet 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste' not found
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyMedicationFourSubstances.json ==
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.type: ValueSet 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp' not found
+ERROR: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.type.coding[0].display: Wrong Display Name 'Allergia' for http://hl7.org/fhir/allergy-intolerance-type#allergy. Valid display is 'Allergy' (for the language(s) 'et')
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.criticality: ValueSet 'https://fhir.ee/ValueSet/allergia-kriitilisus' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.code: ValueSet 'https://fhir.ee/ValueSet/atc-ee' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.code: Unable to check whether the code is in the value set '' because the code system https://fhir.ee/CodeSystem/atc-ee was not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.code.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/atc-ee' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[0].substance: ValueSet 'https://fhir.ee/ValueSet/toimeained' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[0].substance: Unable to check whether the code is in the value set '' because the code system https://fhir.ee/CodeSystem/toimeained was not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[0].substance.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/toimeained' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[0].severity: ValueSet 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[1].substance: ValueSet 'https://fhir.ee/ValueSet/toimeained' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[1].substance.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/toimeained' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[2].substance: ValueSet 'https://fhir.ee/ValueSet/toimeained' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[2].substance.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/toimeained' could not be found, so the code cannot be validated
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[3].substance: ValueSet 'https://fhir.ee/ValueSet/toimeained' not found
+WARNING: AllergyIntolerance/AllergyMedicationFourSubstances: AllergyIntolerance.reaction[3].substance.coding[0].system: A definition for CodeSystem 'https://fhir.ee/CodeSystem/toimeained' could not be found, so the code cannot be validated
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedDrug.json ==
+WARNING: AllergyIntolerance/AllergyPatientReportedDrug: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyPatientReportedDrug: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyPatientReportedDrug: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyPatientReportedDrug: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+
+
+== fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedFood.json ==
+WARNING: AllergyIntolerance/AllergyPatientReportedFood: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/AllergyPatientReportedFood: AllergyIntolerance.category[0]: ValueSet 'https://fhir.ee/ValueSet/allergia-kategooria' not found
+WARNING: AllergyIntolerance/AllergyPatientReportedFood: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/AllergyPatientReportedFood: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+
+
+== fsh-generated/resources/AllergyIntolerance-noAllergy.json ==
+WARNING: AllergyIntolerance/noAllergy: AllergyIntolerance.clinicalStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus' not found
+WARNING: AllergyIntolerance/noAllergy: AllergyIntolerance.verificationStatus: ValueSet 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus' not found
+ERROR: AllergyIntolerance/noAllergy: AllergyIntolerance.code.coding[0].display: Value is 'Teadaolevalt allergiaid ei esine' but is fixed to '716186003' in the profile https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance-no-allergy|0.2.0#AllergyIntolerance.code.coding.display
+WARNING: AllergyIntolerance/noAllergy: AllergyIntolerance.participant[0].function: A definition for the value Set 'http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_402.html' could not be found
+WARNING: AllergyIntolerance/noAllergy: AllergyIntolerance.participant[0].function.coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+
+
+== fsh-generated/resources/Condition-AllergyCondition1.json ==
+
+
+== fsh-generated/resources/ImplementationGuide-ig-ee-allergy.json ==
+WARNING: ImplementationGuide/ig-ee-allergy: ImplementationGuide.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: ImplementationGuide/ig-ee-allergy: ImplementationGuide.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[6].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[7].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[8].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[9].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[10].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[11].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[12].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[13].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[14].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[15].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[16].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[17].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[18].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[19].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/ig-ee-allergy: ImplementationGuide.definition.parameter[27].code: Reference to experimental CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+WARNING: ImplementationGuide/ig-ee-allergy: ImplementationGuide: Constraint failed: cnl-0: 'Name should be usable as an identifier for the module by machine processing applications such as code generation (name.exists() implies name.matches('^[A-Z]([A-Za-z0-9_]){1,254}$'))' (defined in http://hl7.org/fhir/StructureDefinition/ImplementationGuide)
+INFORMATION: Resource: The resource ImplementationGuide/ig-ee-allergy could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Patient-patientExampleMPI.json ==
+WARNING: Patient/patientExampleMPI: Patient.meta.profile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: Patient/patientExampleMPI: Patient.identifier[0].system: No definition could be found for URL value 'https://fhir.ee/sid/pid/est/ni'
+WARNING: Patient/patientExampleMPI: Patient.identifier[1].system: No definition could be found for URL value 'https://fhir.ee/sid/pid/est/ppn'
+
+
+== fsh-generated/resources/PractitionerRole-PractitionerRole1.json ==
+WARNING: PractitionerRole/PractitionerRole1: PractitionerRole.identifier[0].system: No definition could be found for URL value 'https://fhir.ee/sid/pro/est/pho'
+WARNING: PractitionerRole/PractitionerRole1: PractitionerRole.practitioner.identifier.system: No definition could be found for URL value 'https://fhir.ee/sid/pro/est/pho'
+WARNING: PractitionerRole/PractitionerRole1: PractitionerRole.organization.identifier.system: No definition could be found for URL value 'https://fhir.ee/sid/org/est/br'
+INFORMATION: PractitionerRole/PractitionerRole1: PractitionerRole.code[0].coding[0]: This element does not match any known slice defined in the profile https://fhir.ee/spd/StructureDefinition/ee-spd-practitioner-role|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-condition.json ==
+WARNING: StructureDefinition/ee-tis-allergy-condition: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-condition: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/ee-tis-allergy-condition: StructureDefinition.snapshot.element[20].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-condition: StructureDefinition.differential.element[3].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-condition: StructureDefinition.snapshot.element[29].binding: The definition for the element 'Condition.participant.function' binds to the value set 'http://hl7.org/fhir/ValueSet/participation-role-type|5.0.0' which is experimental, but this structure is not labeled as experimental
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-diagnosis.json ==
+WARNING: StructureDefinition/ee-tis-allergy-diagnosis: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-diagnosis: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-diagnosis could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance.json ==
+WARNING: EE TIS AllergyIntolerance.AllergyIntolerance.clinicalStatus: Binding https://fhir.ee/ValueSet/allergia-kliiniline-staatus could not be located
+WARNING: EE TIS AllergyIntolerance.AllergyIntolerance.verificationStatus: Binding https://fhir.ee/ValueSet/allergia-kinnitusstaatus could not be located
+WARNING: EE TIS AllergyIntolerance.AllergyIntolerance.category: Binding https://fhir.ee/ValueSet/allergia-kategooria could not be located
+WARNING: EE TIS AllergyIntolerance.AllergyIntolerance.criticality: Binding https://fhir.ee/ValueSet/allergia-kriitilisus could not be located
+WARNING: EE TIS AllergyIntolerance.AllergyIntolerance.reaction.severity: Binding https://fhir.ee/ValueSet/reaktsiooni-raskusaste could not be located
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[10].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[11].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[12].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[13].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[14].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kriitilisus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[44].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[45].type[0].targetProfile[1]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[70].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[5].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[6].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[7].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[8].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[9].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kriitilisus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[17].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[32].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[33].type[0].targetProfile[1]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[50].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[5].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[6].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[7].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp on element AllergyIntolerance.type could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[8].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[9].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kriitilisus on element AllergyIntolerance.criticality could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.differential.element[50].binding: The valueSet reference https://fhir.ee/ValueSet/reaktsiooni-raskusaste on element AllergyIntolerance.reaction.severity could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[10].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[11].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[12].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp on element AllergyIntolerance.type could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[13].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[14].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kriitilisus on element AllergyIntolerance.criticality could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[44].binding: The definition for the element 'AllergyIntolerance.participant.function' binds to the value set 'http://hl7.org/fhir/ValueSet/participation-role-type|5.0.0' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/ee-tis-allergy-intolerance: StructureDefinition.snapshot.element[70].binding: The valueSet reference https://fhir.ee/ValueSet/reaktsiooni-raskusaste on element AllergyIntolerance.reaction.severity could not be resolved
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-intolerance could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-medication.json ==
+WARNING: EE TIS AllergyIntolerance Medication.AllergyIntolerance.clinicalStatus: Binding https://fhir.ee/ValueSet/allergia-kliiniline-staatus could not be located
+WARNING: EE TIS AllergyIntolerance Medication.AllergyIntolerance.verificationStatus: Binding https://fhir.ee/ValueSet/allergia-kinnitusstaatus could not be located
+WARNING: EE TIS AllergyIntolerance Medication.AllergyIntolerance.category: Binding https://fhir.ee/ValueSet/allergia-kategooria could not be located
+WARNING: EE TIS AllergyIntolerance Medication.AllergyIntolerance.criticality: Binding https://fhir.ee/ValueSet/allergia-kriitilisus could not be located
+WARNING: EE TIS AllergyIntolerance Medication.AllergyIntolerance.reaction.severity: Binding https://fhir.ee/ValueSet/reaktsiooni-raskusaste could not be located
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[10].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[11].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[12].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[13].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[14].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kriitilisus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[15].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/atc-ee'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[44].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[45].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[59].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/toimeained'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[71].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[5].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[6].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[7].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[8].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[9].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kriitilisus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[10].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/atc-ee'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[17].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[32].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[33].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[44].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/toimeained'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[51].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/reaktsiooni-raskusaste'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[5].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[6].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[7].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp on element AllergyIntolerance.type could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[8].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[9].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kriitilisus on element AllergyIntolerance.criticality could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[10].binding: The valueSet reference https://fhir.ee/ValueSet/atc-ee on element AllergyIntolerance.code could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[44].binding: The valueSet reference https://fhir.ee/ValueSet/toimeained on element AllergyIntolerance.reaction.substance could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.differential.element[51].binding: The valueSet reference https://fhir.ee/ValueSet/reaktsiooni-raskusaste on element AllergyIntolerance.reaction.severity could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[10].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[11].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[12].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-voi-talumatuse-tyyp on element AllergyIntolerance.type could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[13].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[14].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kriitilisus on element AllergyIntolerance.criticality could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[15].binding: The valueSet reference https://fhir.ee/ValueSet/atc-ee on element AllergyIntolerance.code could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[44].binding: The definition for the element 'AllergyIntolerance.participant.function' binds to the value set 'http://hl7.org/fhir/ValueSet/participation-role-type|5.0.0' which is experimental, but this structure is not labeled as experimental
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[59].binding: The valueSet reference https://fhir.ee/ValueSet/toimeained on element AllergyIntolerance.reaction.substance could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-medication: StructureDefinition.snapshot.element[71].binding: The valueSet reference https://fhir.ee/ValueSet/reaktsiooni-raskusaste on element AllergyIntolerance.reaction.severity could not be resolved
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-intolerance-medication could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-no-allergy.json ==
+WARNING: EE TIS AllergyIntoleranceNoAllergy.AllergyIntolerance.clinicalStatus: Binding https://fhir.ee/ValueSet/allergia-kliiniline-staatus could not be located
+WARNING: EE TIS AllergyIntoleranceNoAllergy.AllergyIntolerance.verificationStatus: Binding https://fhir.ee/ValueSet/allergia-kinnitusstaatus could not be located
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[10].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[11].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[44].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[45].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[5].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[6].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kinnitusstaatus'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[17].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[32].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[33].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[5].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.differential.element[6].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[10].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[11].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kinnitusstaatus on element AllergyIntolerance.verificationStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-intolerance-no-allergy: StructureDefinition.snapshot.element[44].binding: The definition for the element 'AllergyIntolerance.participant.function' binds to the value set 'http://hl7.org/fhir/ValueSet/participation-role-type|5.0.0' which is experimental, but this structure is not labeled as experimental
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-intolerance-no-allergy could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-patient-reported.json ==
+WARNING: EE TIS AllergyIntolerance Patient Reported.AllergyIntolerance.clinicalStatus: Binding https://fhir.ee/ValueSet/allergia-kliiniline-staatus could not be located
+WARNING: EE TIS AllergyIntolerance Patient Reported.AllergyIntolerance.category: Binding https://fhir.ee/ValueSet/allergia-kategooria could not be located
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[10].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[13].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[27].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[44].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[5].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kliiniline-staatus'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[8].binding.valueSet: A definition could not be found for Canonical URL 'https://fhir.ee/ValueSet/allergia-kategooria'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[17].type[0].targetProfile[0]: There are multiple different potential matches for the url 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '1.6.0', found versions: 1.5.0 (from ee.fhir.mpi#1.5.0), 1.6.0 (from ee.fhir.mpi#1.6.0). Suggested fix: change the canonical reference from 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified' to 'https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified|1.6.0'
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[32].pattern.ofType(CodeableConcept).coding[0]: Coding has no system. A code with no system has no defined meaning, and it cannot be validated. A system should be provided
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[5].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.differential.element[8].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[10].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kliiniline-staatus on element AllergyIntolerance.clinicalStatus could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[13].binding: The valueSet reference https://fhir.ee/ValueSet/allergia-kategooria on element AllergyIntolerance.category could not be resolved
+WARNING: StructureDefinition/ee-tis-allergy-patient-reported: StructureDefinition.snapshot.element[44].binding: The definition for the element 'AllergyIntolerance.participant.function' binds to the value set 'http://hl7.org/fhir/ValueSet/participation-role-type|5.0.0' which is experimental, but this structure is not labeled as experimental
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-patient-reported could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-ee-tis-allergy-reaction-grouper.json ==
+WARNING: StructureDefinition/ee-tis-allergy-reaction-grouper: StructureDefinition.jurisdiction[0]: Unable to check whether the code is in the value set 'http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0' because the code system urn:iso:std:iso:3166 was not found
+WARNING: StructureDefinition/ee-tis-allergy-reaction-grouper: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166' could not be found, so the code cannot be validated
+INFORMATION: Resource: The resource StructureDefinition/ee-tis-allergy-reaction-grouper could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

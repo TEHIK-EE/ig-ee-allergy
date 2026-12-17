@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Condition xmlns="http://hl7.org/fhir">
+  <id value="AllergyCondition1"/>
+  <meta>
+    <profile value="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-condition"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+      <code value="active"/>
+    </coding>
+  </clinicalStatus>
+  <code>
+    <coding>
+      <system value="https://fhir.ee/CodeSystem/rhk10"/>
+      <code value="T78.4"/>
+      <display value="Täpsustamata allergia"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/patientExampleMPI"/>
+  </subject>
+</Condition>

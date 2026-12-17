@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="AllergyMedicationFourSubstances"/>
+  <meta>
+    <profile value="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance-medication"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+      <code value="confirmed"/>
+      <display value="Confirmed"/>
+    </coding>
+  </verificationStatus>
+  <type>
+    <coding>
+      <system value="http://hl7.org/fhir/allergy-intolerance-type"/>
+      <code value="allergy"/>
+      <display value="Allergia"/>
+    </coding>
+  </type>
+  <category value="medication"/>
+  <criticality value="high"/>
+  <code>
+    <coding>
+      <system value="https://fhir.ee/CodeSystem/atc-ee"/>
+      <code value="J01C"/>
+      <display value="Beetalaktaamantibiootikumid, penitsilliinid"/>
+    </coding>
+  </code>
+  <patient>
+    <reference value="Patient/patientExampleMPI"/>
+  </patient>
+  <recordedDate value="2025-12-13"/>
+  <participant>
+    <function>
+      <coding>
+        <code value="author"/>
+      </coding>
+    </function>
+    <actor>
+      <reference value="PractitionerRole/PractitionerRole1"/>
+    </actor>
+  </participant>
+  <note>
+    <text value="Hirmsasti sügeleb."/>
+  </note>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-diagnosis">
+      <valueReference>
+        <reference value="Condition/AllergyCondition1"/>
+      </valueReference>
+    </extension>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-reaction-grouper">
+      <valueString value="12345"/>
+    </extension>
+    <substance>
+      <coding>
+        <system value="https://fhir.ee/CodeSystem/toimeained"/>
+        <code value="8744"/>
+        <display value="bensüülpenitsilliin"/>
+      </coding>
+    </substance>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="2129002"/>
+          <display value="Neeluturse"/>
+        </coding>
+      </concept>
+    </manifestation>
+    <description value="Osadele penitsilliinitüvedele allergiline"/>
+    <onset value="2024-11-11"/>
+    <severity value="mild"/>
+    <exposureRoute>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="26643006"/>
+        <display value="Suukaudne manustamisviis"/>
+      </coding>
+    </exposureRoute>
+  </reaction>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-reaction-grouper">
+      <valueString value="12345"/>
+    </extension>
+    <substance>
+      <coding>
+        <system value="https://fhir.ee/CodeSystem/toimeained"/>
+        <code value="11212"/>
+        <display value="benetamiinpenitsilliin"/>
+      </coding>
+    </substance>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="2129002"/>
+          <display value="Neeluturse"/>
+        </coding>
+      </concept>
+    </manifestation>
+  </reaction>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-reaction-grouper">
+      <valueString value="12345"/>
+    </extension>
+    <substance>
+      <coding>
+        <system value="https://fhir.ee/CodeSystem/toimeained"/>
+        <code value="11828"/>
+        <display value="bensatiinbensüülpenitsilliin"/>
+      </coding>
+    </substance>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="2129002"/>
+          <display value="Neeluturse"/>
+        </coding>
+      </concept>
+    </manifestation>
+  </reaction>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-reaction-grouper">
+      <valueString value="12345"/>
+    </extension>
+    <substance>
+      <coding>
+        <system value="https://fhir.ee/CodeSystem/toimeained"/>
+        <code value="10920"/>
+        <display value="bensatiinfenoksümetüülpenitsilliin"/>
+      </coding>
+    </substance>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="2129002"/>
+          <display value="Neeluturse"/>
+        </coding>
+      </concept>
+    </manifestation>
+  </reaction>
+</AllergyIntolerance>

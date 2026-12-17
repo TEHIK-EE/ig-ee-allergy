@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="patientExampleMPI"/>
+  <meta>
+    <profile value="https://fhir.ee/mpi/StructureDefinition/ee-mpi-patient-verified"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <identifier>
+    <system value="https://fhir.ee/sid/pid/est/ni"/>
+    <value value="38301105216"/>
+  </identifier>
+  <identifier>
+    <system value="https://fhir.ee/sid/pid/est/ppn"/>
+    <value value="K0307337"/>
+    <period>
+      <end value="2023-12-28"/>
+    </period>
+    <assigner>
+      <display value="Estonian Police and Board Agency"/>
+    </assigner>
+  </identifier>
+  <active value="true"/>
+  <name>
+    <use value="official"/>
+    <family value="Lööve"/>
+    <given value="Leena"/>
+  </name>
+  <gender value="female"/>
+  <address>
+    <use value="work"/>
+    <country value="EE"/>
+  </address>
+</Patient>

@@ -1,0 +1,54 @@
+{
+  "resourceType" : "PractitionerRole",
+  "id" : "PractitionerRole1",
+  "meta" : {
+    "profile" : ["https://fhir.ee/spd/StructureDefinition/ee-spd-practitioner-role"]
+  },
+  "language" : "et",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"et\" lang=\"et\"><p class=\"res-header-id\"><b>Generated Narrative: PractitionerRole PractitionerRole1</b></p><a name=\"PractitionerRole1\"> </a><a name=\"hcPractitionerRole1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: et</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"https://fhir.ee/spd/1.0.0/StructureDefinition-ee-spd-practitioner-role.html\">EE SPD PractitionerRole</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Mari Maasikas: Allergoloog-immunoloog või allergoloog at SA Põhja-Eesti Regionaalhaigla (https://fhir.ee/sid/pro/est/pho#D99876)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Record is active\">Active:</td><td>true</td><td style=\"background-color: #f3f5da\" title=\"The period during which this record applies\">Valid Period:</td><td>2008-01-01 --&gt; (ongoing)</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The practitioner who is able to provide the services in this role\">Practitioner:</td><td colspan=\"3\">Mari Maasikas (Identifier: <code>https://fhir.ee/sid/pro/est/pho</code>/D12345)</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The organization where the practitioner performs the roles\">Organization:</td><td colspan=\"3\">SA Põhja-Eesti Regionaalhaigla (Identifier: <code>https://fhir.ee/sid/org/est/br</code>/90006399)</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Roles which this practitioner is authorized to perform for the organization\">Role:</td><td colspan=\"3\"><span title=\"Codes:{https://fhir.ee/CodeSystem/ametite-klassifikaator 22121101}\">Allergoloog-immunoloog või allergoloog</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The specialties of the practitioner in this role\">Specialty:</td><td colspan=\"3\"><span title=\"Codes:{https://fhir.ee/CodeSystem/erialad E470}\">allergoloogia-immunoloogia</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Ways to contact the practitioner in this role\">Contact Detail</td><td colspan=\"3\"><ul><li><a href=\"tel:+372444555\">+372 444555</a></li></ul></td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "https://fhir.ee/sid/pro/est/pho",
+    "value" : "D99876"
+  }],
+  "active" : true,
+  "period" : {
+    "start" : "2008-01-01"
+  },
+  "practitioner" : {
+    "identifier" : {
+      "system" : "https://fhir.ee/sid/pro/est/pho",
+      "value" : "D12345"
+    },
+    "display" : "Mari Maasikas"
+  },
+  "organization" : {
+    "identifier" : {
+      "system" : "https://fhir.ee/sid/org/est/br",
+      "value" : "90006399"
+    },
+    "display" : "SA Põhja-Eesti Regionaalhaigla"
+  },
+  "code" : [{
+    "coding" : [{
+      "system" : "https://fhir.ee/CodeSystem/ametite-klassifikaator",
+      "code" : "22121101",
+      "display" : "Allergoloog-immunoloog või allergoloog"
+    }]
+  }],
+  "specialty" : [{
+    "coding" : [{
+      "system" : "https://fhir.ee/CodeSystem/erialad",
+      "code" : "E470",
+      "display" : "allergoloogia-immunoloogia"
+    }]
+  }],
+  "contact" : [{
+    "telecom" : [{
+      "system" : "phone",
+      "value" : "+372 444555"
+    }]
+  }]
+}

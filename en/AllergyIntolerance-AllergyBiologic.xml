@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="AllergyBiologic"/>
+  <meta>
+    <profile value="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+      <code value="confirmed"/>
+      <display value="Confirmed"/>
+    </coding>
+  </verificationStatus>
+  <type>
+    <coding>
+      <system value="http://hl7.org/fhir/allergy-intolerance-type"/>
+      <code value="allergy"/>
+    </coding>
+  </type>
+  <category value="biologic"/>
+  <criticality value="low"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="288328004"/>
+      <display value="Mesilase mürk"/>
+    </coding>
+  </code>
+  <patient>
+    <reference value="Patient/patientExampleMPI"/>
+  </patient>
+  <recordedDate value="2025-12-13"/>
+  <participant>
+    <function>
+      <coding>
+        <code value="author"/>
+      </coding>
+    </function>
+    <actor>
+      <reference value="PractitionerRole/PractitionerRole1"/>
+    </actor>
+  </participant>
+  <note>
+    <text value="Hirmsasti sügeleb."/>
+  </note>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-diagnosis">
+      <valueReference>
+        <reference value="Condition/AllergyCondition1"/>
+      </valueReference>
+    </extension>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="126485001"/>
+          <display value="Urtikaaria"/>
+        </coding>
+      </concept>
+    </manifestation>
+    <description value="Mesilase nõelamiskohta tekkisid sügelevad kublad."/>
+    <onset value="2024-11-11"/>
+    <severity value="mild"/>
+    <exposureRoute>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="448598008"/>
+        <display value="Kutaanne manustamisviis"/>
+      </coding>
+    </exposureRoute>
+  </reaction>
+</AllergyIntolerance>

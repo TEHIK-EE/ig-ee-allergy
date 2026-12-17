@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PractitionerRole xmlns="http://hl7.org/fhir">
+  <id value="PractitionerRole1"/>
+  <meta>
+    <profile value="https://fhir.ee/spd/StructureDefinition/ee-spd-practitioner-role"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <identifier>
+    <system value="https://fhir.ee/sid/pro/est/pho"/>
+    <value value="D99876"/>
+  </identifier>
+  <active value="true"/>
+  <period>
+    <start value="2008-01-01"/>
+  </period>
+  <practitioner>
+    <identifier>
+      <system value="https://fhir.ee/sid/pro/est/pho"/>
+      <value value="D12345"/>
+    </identifier>
+    <display value="Mari Maasikas"/>
+  </practitioner>
+  <organization>
+    <identifier>
+      <system value="https://fhir.ee/sid/org/est/br"/>
+      <value value="90006399"/>
+    </identifier>
+    <display value="SA Põhja-Eesti Regionaalhaigla"/>
+  </organization>
+  <code>
+    <coding>
+      <system value="https://fhir.ee/CodeSystem/ametite-klassifikaator"/>
+      <code value="22121101"/>
+      <display value="Allergoloog-immunoloog või allergoloog"/>
+    </coding>
+  </code>
+  <specialty>
+    <coding>
+      <system value="https://fhir.ee/CodeSystem/erialad"/>
+      <code value="E470"/>
+      <display value="allergoloogia-immunoloogia"/>
+    </coding>
+  </specialty>
+  <contact>
+    <telecom>
+      <system value="phone"/>
+      <value value="+372 444555"/>
+    </telecom>
+  </contact>
+</PractitionerRole>

@@ -1,0 +1,46 @@
+# ig-ee-allergy#0.2.0: EE TIS Allergy IG(en)
+
+## Pages
+
+* [Home](en/index.md)
+* [Downloads](en/downloads.md)
+* [Allergy API](en/allergy-api.md)
+* [Contacts](en/contacts.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Search](en/search.md)
+* [Changes](en/changes.md)
+* [About](en/other.md)
+* [Known Issues](en/knownissues.md)
+
+## Resources
+
+### Resource Profiles
+
+* [EE TIS Condition](en/StructureDefinition-ee-tis-allergy-condition.md)
+* [EE TIS AllergyIntolerance Medication](en/StructureDefinition-ee-tis-allergy-intolerance-medication.md)
+* [EE TIS AllergyIntoleranceNoAllergy](en/StructureDefinition-ee-tis-allergy-intolerance-no-allergy.md)
+* [EE TIS AllergyIntolerance](en/StructureDefinition-ee-tis-allergy-intolerance.md)
+* [EE TIS AllergyIntolerance Patient Reported](en/StructureDefinition-ee-tis-allergy-patient-reported.md)
+
+### Extensions
+
+* [Diagnose of allergy/intolerance](en/StructureDefinition-ee-tis-allergy-diagnosis.md)
+* [Grouper for reactions](en/StructureDefinition-ee-tis-allergy-reaction-grouper.md)
+
+### ImplementationGuides
+
+* [EE TIS Allergy IG](en/ImplementationGuide-ig-ee-allergy.md)
+
+### Examples
+
+* [AllergyBiologic (AllergyIntolerance)](en/AllergyIntolerance-AllergyBiologic.md)
+* [AllergyEnvironment (AllergyIntolerance)](en/AllergyIntolerance-AllergyEnvironment.md)
+* [AllergyFood (AllergyIntolerance)](en/AllergyIntolerance-AllergyFood.md)
+* [AllergyMedication (AllergyIntolerance)](en/AllergyIntolerance-AllergyMedication.md)
+* [AllergyMedicationFourSubstances (AllergyIntolerance)](en/AllergyIntolerance-AllergyMedicationFourSubstances.md)
+* [AllergyPatientReportedDrug (AllergyIntolerance)](en/AllergyIntolerance-AllergyPatientReportedDrug.md)
+* [AllergyPatientReportedFood (AllergyIntolerance)](en/AllergyIntolerance-AllergyPatientReportedFood.md)
+* [noAllergy (AllergyIntolerance)](en/AllergyIntolerance-noAllergy.md)
+* [AllergyCondition1 (Condition)](en/Condition-AllergyCondition1.md)
+* [patientExampleMPI (Patient)](en/Patient-patientExampleMPI.md)
+* [PractitionerRole1 (PractitionerRole)](en/PractitionerRole-PractitionerRole1.md)

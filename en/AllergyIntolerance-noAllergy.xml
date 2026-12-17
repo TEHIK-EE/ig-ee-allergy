@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="noAllergy"/>
+  <meta>
+    <profile value="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance-no-allergy"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+      <code value="presumed"/>
+      <display value="Presumed"/>
+    </coding>
+  </verificationStatus>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="716186003"/>
+      <display value="Teadaolevalt allergiaid ei esine"/>
+    </coding>
+  </code>
+  <patient>
+    <reference value="Patient/patientExampleMPI"/>
+  </patient>
+  <recordedDate value="2025-12-13"/>
+  <participant>
+    <function>
+      <coding>
+        <code value="author"/>
+      </coding>
+    </function>
+    <actor>
+      <reference value="PractitionerRole/PractitionerRole1"/>
+    </actor>
+  </participant>
+</AllergyIntolerance>

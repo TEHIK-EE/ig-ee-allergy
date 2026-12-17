@@ -1,0 +1,915 @@
+{
+  "date" : "Thu, 17 Dec, 2026 07:58:53 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-ig-ee-allergy.json",
+    "size" : 10719,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 31,
+      "length" : 8
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 58
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 2742
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 42
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 64
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyBiologic.json",
+    "size" : 2304,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 5
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 34,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 319
+    },
+    {
+      "activity" : "validate",
+      "start" : 45,
+      "length" : 1680
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 20
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyEnvironment.json",
+    "size" : 2376,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 47,
+      "length" : 716
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 8
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 13
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyFood.json",
+    "size" : 2350,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 47,
+      "length" : 957
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyMedication.json",
+    "size" : 2615,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 48,
+      "length" : 695
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 6
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyMedicationFourSubstances.json",
+    "size" : 4887,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 3
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 6
+    },
+    {
+      "activity" : "validate",
+      "start" : 49,
+      "length" : 252
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 7
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 13
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedDrug.json",
+    "size" : 1722,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 49,
+      "length" : 722
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-AllergyPatientReportedFood.json",
+    "size" : 1678,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 50,
+      "length" : 478
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/AllergyIntolerance-noAllergy.json",
+    "size" : 1148,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 51,
+      "length" : 466
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 7
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Condition-AllergyCondition1.json",
+    "size" : 611,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 51,
+      "length" : 465
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-patientExampleMPI.json",
+    "size" : 772,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 52
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 3045
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 5
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 14
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/PractitionerRole-PractitionerRole1.json",
+    "size" : 1307,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 55,
+      "length" : 3278
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 4
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-condition.json",
+    "size" : 1324,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 31,
+      "length" : 38
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 585
+    },
+    {
+      "activity" : "validate",
+      "start" : 37,
+      "length" : 587
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 41
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 1427
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 433
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 86,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-diagnosis.json",
+    "size" : 1552,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 31,
+      "length" : 9
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 53
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 225
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 56
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-medication.json",
+    "size" : 16965,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 16
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 22
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 31,
+      "length" : 1335
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 35,
+      "length" : 1772
+    },
+    {
+      "activity" : "validate",
+      "start" : 38,
+      "length" : 4090
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 78
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 873
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 274
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 9
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 86,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance-no-allergy.json",
+    "size" : 11013,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 12
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 32,
+      "length" : 59
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 43
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 184
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 56
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 410
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 151
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 86,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-intolerance.json",
+    "size" : 16597,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 15
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 32,
+      "length" : 60
+    },
+    {
+      "activity" : "scan",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 36,
+      "length" : 531
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 239
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 96
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 643
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 153
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 86,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-patient-reported.json",
+    "size" : 12193,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 14
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 13
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 32,
+      "length" : 43
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 39
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 146
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 59
+    },
+    {
+      "activity" : "generate2",
+      "start" : 64,
+      "length" : 703
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 149
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 68,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ee-tis-allergy-reaction-grouper.json",
+    "size" : 1510,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 31,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 31,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 32,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 37,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 42,
+      "length" : 23
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 45,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 162
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 30
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 74,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 1326,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/menu.xml",
+    "size" : 1823
+  },
+  {
+    "name" : "/input/pagecontent/search.xml",
+    "size" : 341,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 37
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/allergy-api.md",
+    "size" : 24584,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 8
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/other.md",
+    "size" : 9
+  },
+  {
+    "name" : "/input/pagecontent/changes.xml",
+    "size" : 478,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 23
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/knownissues.md",
+    "size" : 109
+  },
+  {
+    "name" : "/input/pagecontent/contacts.md",
+    "size" : 377,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 354
+  },
+  {
+    "name" : "/input/pagecontent/downloads.xml",
+    "size" : 217,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 24
+    }]
+  },
+  {
+    "name" : "/input/images",
+    "size" : 0
+  },
+  {
+    "name" : "/input/images/robots.txt",
+    "size" : 24,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/images/sample.png",
+    "size" : 2028720,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240
+  }]
+}

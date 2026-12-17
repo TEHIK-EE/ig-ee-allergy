@@ -1,0 +1,64 @@
+{
+  "resourceType" : "AllergyIntolerance",
+  "id" : "AllergyPatientReportedFood",
+  "meta" : {
+    "profile" : ["https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-patient-reported"]
+  },
+  "language" : "et",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"et\" lang=\"et\"><p class=\"res-header-id\"><b>Generated Narrative: AllergyIntolerance AllergyPatientReportedFood</b></p><a name=\"AllergyPatientReportedFood\"> </a><a name=\"hcAllergyPatientReportedFood\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: et</p><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-ee-tis-allergy-patient-reported.html\">EE TIS AllergyIntolerance Patient Reported</a></p></div><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}\">Active</span></p><p><b>category</b>: Food</p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 762952008}\">Maapähkel</span></p><p><b>patient</b>: <a href=\"Patient-patientExampleMPI.html\">Leena Lööve (official) Female, DoB Unknown ( https://fhir.ee/sid/pid/est/ni#38301105216)</a></p><p><b>recordedDate</b>: 2024-12-13</p><h3>Participants</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Function</b></td><td><b>Actor</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:\">author</span></td><td><a href=\"Patient-patientExampleMPI.html\">Leena Lööve (official) Female, DoB Unknown ( https://fhir.ee/sid/pid/est/ni#38301105216)</a></td></tr></table><p><b>note</b>: </p><blockquote><div><p>sõin pähkleid hakkasin sügelema</p>\n</div></blockquote><blockquote><p><b>reaction</b></p><h3>Manifestations</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Concept</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{http://snomed.info/sct 40275004}\">Kontaktdermatiit</span></td></tr></table><p><b>description</b>: Pärast maapähklite söömist tekkis sügelev nahalööve.</p><p><b>onset</b>: 2023-12-23</p><p><b>exposureRoute</b>: <span title=\"Codes:{http://snomed.info/sct 26643006}\">Suukaudne manustamisviis</span></p></blockquote></div>"
+  },
+  "clinicalStatus" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+      "code" : "active",
+      "display" : "Active"
+    }]
+  },
+  "category" : ["food"],
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "code" : "762952008",
+      "display" : "Maapähkel"
+    }]
+  },
+  "patient" : {
+    "reference" : "Patient/patientExampleMPI"
+  },
+  "recordedDate" : "2024-12-13",
+  "participant" : [{
+    "function" : {
+      "coding" : [{
+        "code" : "author"
+      }]
+    },
+    "actor" : {
+      "reference" : "Patient/patientExampleMPI"
+    }
+  }],
+  "note" : [{
+    "text" : "sõin pähkleid hakkasin sügelema"
+  }],
+  "reaction" : [{
+    "manifestation" : [{
+      "concept" : {
+        "coding" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "40275004",
+          "display" : "Kontaktdermatiit"
+        }]
+      }
+    }],
+    "description" : "Pärast maapähklite söömist tekkis sügelev nahalööve.",
+    "onset" : "2023-12-23",
+    "exposureRoute" : {
+      "coding" : [{
+        "system" : "http://snomed.info/sct",
+        "code" : "26643006",
+        "display" : "Suukaudne manustamisviis"
+      }]
+    }
+  }]
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="AllergyFood"/>
+  <meta>
+    <profile value="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/>
+  </text>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+      <display value="Active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"/>
+      <code value="confirmed"/>
+      <display value="Confirmed"/>
+    </coding>
+  </verificationStatus>
+  <type>
+    <coding>
+      <system value="http://hl7.org/fhir/allergy-intolerance-type"/>
+      <code value="allergy"/>
+      <display value="Allergia"/>
+    </coding>
+  </type>
+  <category value="food"/>
+  <criticality value="low"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="735215001"/>
+      <display value="Õun"/>
+    </coding>
+  </code>
+  <patient>
+    <reference value="Patient/patientExampleMPI"/>
+  </patient>
+  <recordedDate value="2025-12-13"/>
+  <participant>
+    <function>
+      <coding>
+        <code value="author"/>
+      </coding>
+    </function>
+    <actor>
+      <reference value="PractitionerRole/PractitionerRole1"/>
+    </actor>
+  </participant>
+  <note>
+    <text value="Käinud juba 5 erineva allergoloogi juures."/>
+  </note>
+  <reaction>
+    <extension url="https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-diagnosis">
+      <valueReference>
+        <reference value="Condition/AllergyCondition1"/>
+      </valueReference>
+    </extension>
+    <manifestation>
+      <concept>
+        <coding>
+          <system value="http://snomed.info/sct"/>
+          <code value="81950002"/>
+          <display value="Keele turse"/>
+        </coding>
+      </concept>
+    </manifestation>
+    <description value="Umbes 15 minutit pärast õuna söömist tekkis keele turse."/>
+    <onset value="2024-11-11"/>
+    <severity value="mild"/>
+    <exposureRoute>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="26643006"/>
+        <display value="Suukaudne manustamisviis"/>
+      </coding>
+    </exposureRoute>
+  </reaction>
+</AllergyIntolerance>
