@@ -13,7 +13,7 @@ Description: "An example of a biologic allergy."
 * category = #biologic
 * type.coding.code = #allergy
 * type.coding.system = $allergy-type
-* type.coding.display = "Allergia"
+//* type.coding.display = "Allergia"
 * recordedDate = "2025-12-13" 
 * clinicalStatus = $clinical-status#active "Active"
 * verificationStatus = $verification-status#confirmed "Confirmed"
@@ -24,7 +24,7 @@ Description: "An example of a biologic allergy."
 * reaction.extension[=].valueReference = Reference(AllergyCondition1) //"https://fhir.ee/StructureDefinition/ee-tis-allergy-condition" //Reference(Condition/$allergy-condition) //"https://fhir.ee/StructureDefinition/ee-tis-allergy-condition"
 * reaction.manifestation.concept.coding.system = $sct
 * reaction.manifestation.concept.coding.code = #126485001
-* reaction.manifestation.concept.coding.display = "Nõgeslööve"
+* reaction.manifestation.concept.coding.display = "Urtikaaria"
 * reaction.severity = $severity#mild "Mild"
 * reaction.exposureRoute = $sct#448598008 "Kutaanne manustamisviis"
 * reaction.onset = "2024-11-11"
