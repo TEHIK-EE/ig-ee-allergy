@@ -4,9 +4,9 @@ Title: "Example of a medication allergy, reaction with many substances."
 Description: "Example of a medication allergy where several different penicillin related substances cause reaction."
 * meta.profile = "https://fhir.ee/allergy/StructureDefinition/ee-tis-allergy-intolerance-medication"
 * language = #et
-* code.coding[0].system = $allergy-code
-* code.coding[=].code = #764146007 
-* code.coding[=].display = "Penitsilliin"
+* code.coding[0].system = $atc-ee
+* code.coding[=].code = #J01C 
+* code.coding[=].display = "Beetalaktaamantibiootikumid, penitsilliinid"
 * patient = Reference(Patient/patientExampleMPI)
 * participant.actor = Reference(PractitionerRole1)
 * participant.function = #author
