@@ -18,6 +18,3 @@ Description: "Arsti roll tervishoiuasutuses, kes allergia kandis."
 * contact.telecom.value = "+372 444555" 
 * code.coding[tor] = $occupation#22121101 "Allergoloog-immunoloog või allergoloog"
 * specialty = $erialad#E470 "allergoloogia-immunoloogia"
-//* location = Reference(Location/location-narva-haigla)
-* contact.telecom.value = "5555551"
-* contact.telecom.system = #phone

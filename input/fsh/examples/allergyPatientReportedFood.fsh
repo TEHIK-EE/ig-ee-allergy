@@ -21,6 +21,6 @@ Description: "A food allergy reported by patient."
 * reaction.manifestation.concept.coding.code = #40275004 
 * reaction.manifestation.concept.coding.display = "Kontaktdermatiit"
 * reaction.onset = "2023-12-23"
-* reaction.exposureRoute.coding = $sct#47625008	"Suukaudne manustamisviis"
+* reaction.exposureRoute.coding = $sct#26643006	"Suukaudne manustamisviis"
 * reaction.description = "Pärast maapähklite söömist tekkis sügelev nahalööve."
 * note.text = "sõin pähkleid hakkasin sügelema"

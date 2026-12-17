@@ -26,6 +26,6 @@ Description: "An example of a environmental allergy."
 * reaction.manifestation.concept.coding.code = #40275004
 * reaction.manifestation.concept.coding.display = "Kontaktdermatiit"
 * reaction.severity = $severity#mild "Mild"
-* reaction.exposureRoute = $sct#447694001 "Kutaanne manustamisviis"
+* reaction.exposureRoute = $sct#448598008 "Kutaanne manustamisviis"
 * reaction.onset = "2024-11-11"
 * reaction.description = "Lateksikinnaste kandmise järel tekkis kätele kontaktdermatiit."
